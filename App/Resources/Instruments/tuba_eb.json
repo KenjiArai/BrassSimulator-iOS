@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "tuba_eb",
+  "basePitch": 27,
+  "transposition": 0,
+  "mechanism": "valve",
+  "valves": [
+    {
+      "id": 1,
+      "semitones": -2
+    },
+    {
+      "id": 2,
+      "semitones": -1
+    },
+    {
+      "id": 3,
+      "semitones": -3
+    },
+    {
+      "id": 4,
+      "semitones": -5
+    }
+  ],
+  "tubes": [
+    {
+      "id": "main",
+      "basePitch": 27,
+      "triggerPressed": false
+    }
+  ],
+  "fingeringOverrides": [],
+  "verification": "theoretical_model_only"
+}

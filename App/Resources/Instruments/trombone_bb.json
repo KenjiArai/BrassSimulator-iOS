@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "trombone_bb",
+  "basePitch": 34,
+  "transposition": 0,
+  "mechanism": "slide",
+  "valves": [],
+  "tubes": [
+    {
+      "id": "main",
+      "basePitch": 34,
+      "triggerPressed": false
+    }
+  ],
+  "fingeringOverrides": [],
+  "positions": [
+    {
+      "id": 1,
+      "semitones": 0
+    },
+    {
+      "id": 2,
+      "semitones": -1
+    },
+    {
+      "id": 3,
+      "semitones": -2
+    },
+    {
+      "id": 4,
+      "semitones": -3
+    },
+    {
+      "id": 5,
+      "semitones": -4
+    },
+    {
+      "id": 6,
+      "semitones": -5
+    },
+    {
+      "id": 7,
+      "semitones": -6
+    }
+  ],
+  "verification": "theoretical_model_only"
+}

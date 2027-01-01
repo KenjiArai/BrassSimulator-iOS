@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "horn_double_f_bb",
+  "basePitch": 29,
+  "transposition": -7,
+  "mechanism": "valve",
+  "valves": [
+    {
+      "id": 1,
+      "semitones": -2
+    },
+    {
+      "id": 2,
+      "semitones": -1
+    },
+    {
+      "id": 3,
+      "semitones": -3
+    }
+  ],
+  "tubes": [
+    {
+      "id": "main",
+      "basePitch": 29,
+      "triggerPressed": false
+    },
+    {
+      "id": "bb",
+      "basePitch": 34,
+      "triggerPressed": true
+    }
+  ],
+  "fingeringOverrides": [],
+  "verification": "theoretical_model_only"
+}

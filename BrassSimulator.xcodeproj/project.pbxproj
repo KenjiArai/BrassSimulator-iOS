@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		0CE524977366F7B2223E1175 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "DemoAssembler.swift";
+			sourceTree = "<group>";
+		};
+		358C5102933773F2415EDC56 = {
+			isa = "PBXBuildFile";
+			fileRef = "0CE524977366F7B2223E1175";
+		};
+		2D8EA5BFC7FB96EFB94784DD = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "DemoPresenter.swift";
+			sourceTree = "<group>";
+		};
+		DF8B1ECB41A2FCF1B7D8F439 = {
+			isa = "PBXBuildFile";
+			fileRef = "2D8EA5BFC7FB96EFB94784DD";
+		};
+		CD8129F9A19344A69D28CB6D = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "DemoView.swift";
+			sourceTree = "<group>";
+		};
+		856BF567CA93124F1D3B18A0 = {
+			isa = "PBXBuildFile";
+			fileRef = "CD8129F9A19344A69D28CB6D";
+		};
+		F072A842D33BF427A7B18B63 = {
+			isa = "PBXGroup";
+			children = (
+				"0CE524977366F7B2223E1175",
+				"2D8EA5BFC7FB96EFB94784DD",
+				"CD8129F9A19344A69D28CB6D",
+			);
+			path = "Demo";
+			sourceTree = "<group>";
+		};
+		61EDC9B9622E193A6F64FA6A = {
+			isa = "PBXGroup";
+			children = (
+				"F072A842D33BF427A7B18B63",
+			);
+			path = "Application";
+			sourceTree = "<group>";
+		};
+		4B86E2D49E9409B29FE7803C = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "BrassSimulatorApp.swift";
+			sourceTree = "<group>";
+		};
+		05108563D008184F55C60DCB = {
+			isa = "PBXBuildFile";
+			fileRef = "4B86E2D49E9409B29FE7803C";
+		};
+		857CCB841F13BFCA9D7C4935 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "LocalInstrumentRepository.swift";
+			sourceTree = "<group>";
+		};
+		22229B77F38FD0F5666AEE90 = {
+			isa = "PBXBuildFile";
+			fileRef = "857CCB841F13BFCA9D7C4935";
+		};
+		ACFEAC4DEB04B86C9E5C9EED = {
+			isa = "PBXGroup";
+			children = (
+				"857CCB841F13BFCA9D7C4935",
+			);
+			path = "Instrument";
+			sourceTree = "<group>";
+		};
+		8B655B767B1802E408A61C0B = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "AudioPlaybackService.swift";
+			sourceTree = "<group>";
+		};
+		5F31758593BA4BA5CA588138 = {
+			isa = "PBXBuildFile";
+			fileRef = "8B655B767B1802E408A61C0B";
+		};
+		3796C81A74A37AE3FC137939 = {
+			isa = "PBXGroup";
+			children = (
+				"8B655B767B1802E408A61C0B",
+			);
+			path = "Playback";
+			sourceTree = "<group>";
+		};
+		14DBBA40EFF2D206AB01C7B6 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "BundledScoreRepository.swift";
+			sourceTree = "<group>";
+		};
+		70AE11814551B637699E2C4D = {
+			isa = "PBXBuildFile";
+			fileRef = "14DBBA40EFF2D206AB01C7B6";
+		};
+		8FEE93978AC852E80C9052FF = {
+			isa = "PBXGroup";
+			children = (
+				"14DBBA40EFF2D206AB01C7B6",
+			);
+			path = "Score";
+			sourceTree = "<group>";
+		};
+		E1C974490C848D3F354A19D3 = {
+			isa = "PBXGroup";
+			children = (
+				"ACFEAC4DEB04B86C9E5C9EED",
+				"3796C81A74A37AE3FC137939",
+				"8FEE93978AC852E80C9052FF",
+			);
+			path = "Data";
+			sourceTree = "<group>";
+		};
+		53D714AEC50FABBB864DE00D = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder";
+			path = "Instruments";
+			sourceTree = "<group>";
+		};
+		979E1191B145137D9109D555 = {
+			isa = "PBXBuildFile";
+			fileRef = "53D714AEC50FABBB864DE00D";
+		};
+		8DDBD01E19E1FE5220F040D5 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.json.xcstrings";
+			path = "Localizable.xcstrings";
+			sourceTree = "<group>";
+		};
+		92AE5696B4AC0277B233DB82 = {
+			isa = "PBXBuildFile";
+			fileRef = "8DDBD01E19E1FE5220F040D5";
+		};
+		C11A236084F69B2796AB075A = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder";
+			path = "Scores";
+			sourceTree = "<group>";
+		};
+		FF09CA9E046DE5E6B130741D = {
+			isa = "PBXBuildFile";
+			fileRef = "C11A236084F69B2796AB075A";
+		};
+		253FC9193371ACB63251A4F4 = {
+			isa = "PBXGroup";
+			children = (
+				"53D714AEC50FABBB864DE00D",
+				"8DDBD01E19E1FE5220F040D5",
+				"C11A236084F69B2796AB075A",
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		0AC80366F051D3622055250B = {
+			isa = "PBXGroup";
+			children = (
+				"61EDC9B9622E193A6F64FA6A",
+				"4B86E2D49E9409B29FE7803C",
+				"E1C974490C848D3F354A19D3",
+				"253FC9193371ACB63251A4F4",
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		12A6ACDE4805A2AD71E42E20 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "BrassSimulator.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		27376E0C7D98A85EF39644D5 = {
+			isa = "PBXGroup";
+			children = (
+				"12A6ACDE4805A2AD71E42E20",
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		171D6C198AE40ED4A040BB61 = {
+			isa = "PBXGroup";
+			children = (
+				"0AC80366F051D3622055250B",
+				"27376E0C7D98A85EF39644D5",
+			);
+			sourceTree = "<group>";
+		};
+		7F1BE8ECB7B8DEC21BE2EFA4 = {
+			isa = "XCLocalSwiftPackageReference";
+			relativePath = "Core";
+		};
+		FB8D044B4BD0824C1CA069CC = {
+			isa = "XCSwiftPackageProductDependency";
+			package = "7F1BE8ECB7B8DEC21BE2EFA4";
+			productName = "BrassCore";
+		};
+		FFA5990D925ABA3327EB43C2 = {
+			isa = "PBXBuildFile";
+			productRef = "FB8D044B4BD0824C1CA069CC";
+		};
+		39FFBC85D37FF1CA034C6091 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"358C5102933773F2415EDC56",
+				"DF8B1ECB41A2FCF1B7D8F439",
+				"856BF567CA93124F1D3B18A0",
+				"05108563D008184F55C60DCB",
+				"22229B77F38FD0F5666AEE90",
+				"5F31758593BA4BA5CA588138",
+				"70AE11814551B637699E2C4D",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34314BCB29762060D2BCA633 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"FFA5990D925ABA3327EB43C2",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BE49C2F18478398BC53F65 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"979E1191B145137D9109D555",
+				"92AE5696B4AC0277B233DB82",
+				"FF09CA9E046DE5E6B130741D",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42B6A36DC35DA7A62795F263 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_VERSION = "5.0";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+			name = "Debug";
+		};
+		AE24165D623E247655E452C0 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_VERSION = "5.0";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		1B9DAA1375A387B9D21031EF = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"42B6A36DC35DA7A62795F263",
+				"AE24165D623E247655E452C0",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		52108CB552E110B0FC0A103B = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.saclalis.BrassSimulator";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "0.1.0";
+				CODE_SIGN_STYLE = "Automatic";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+			name = "Debug";
+		};
+		DF03F667C043735DF57EC8E0 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.saclalis.BrassSimulator";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "0.1.0";
+				CODE_SIGN_STYLE = "Automatic";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		2B29651C5D60CB44D2936B9D = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"52108CB552E110B0FC0A103B",
+				"DF03F667C043735DF57EC8E0",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		404D73093D6C84F272BDBF47 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "2B29651C5D60CB44D2936B9D";
+			buildPhases = (
+				"39FFBC85D37FF1CA034C6091",
+				"34314BCB29762060D2BCA633",
+				"F7BE49C2F18478398BC53F65",
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "BrassSimulator";
+			packageProductDependencies = (
+				"FB8D044B4BD0824C1CA069CC",
+			);
+			productName = "BrassSimulator";
+			productReference = "12A6ACDE4805A2AD71E42E20";
+			productType = "com.apple.product-type.application";
+		};
+		D126F759B199D41FFCF0AB76 = {
+			isa = "PBXProject";
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				LastSwiftUpdateCheck = "1600";
+				LastUpgradeCheck = "1600";
+				TargetAttributes = {
+					404D73093D6C84F272BDBF47 = {
+						CreatedOnToolsVersion = "16.0";
+					};
+				};
+			};
+			buildConfigurationList = "1B9DAA1375A387B9D21031EF";
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"en",
+				"ja",
+				"Base",
+			);
+			mainGroup = "171D6C198AE40ED4A040BB61";
+			packageReferences = (
+				"7F1BE8ECB7B8DEC21BE2EFA4",
+			);
+			productRefGroup = "27376E0C7D98A85EF39644D5";
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				"404D73093D6C84F272BDBF47",
+			);
+		};
+	};
+	rootObject = "D126F759B199D41FFCF0AB76";
+}

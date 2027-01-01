@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "sample_001",
+  "title": "Scale Practice",
+  "ticksPerQuarterNote": 480,
+  "tracks": [
+    {
+      "id": "track_001",
+      "name": "Trumpet",
+      "channel": 0,
+      "program": 56,
+      "notes": [
+        { "bpm": 120 },
+        { "timeSignature": [4, 4] },
+        { "velocity": 80 },
+        { "pitch": 58, "duration": 480 },
+        { "pitch": 60, "duration": 480 },
+        { "pitch": 62, "duration": 240 },
+        { "pitch": 63, "duration": 240 },
+        { "bpm": 90 },
+        { "rest": 480 },
+        { "velocity": 95 },
+        { "pitch": 65, "duration": 960 },
+        { "bpm": 140 },
+        { "pitch": 67, "duration": 480 }
+      ]
+    }
+  ]
+}

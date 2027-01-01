@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "tenor_horn_eb",
+  "basePitch": 39,
+  "transposition": -9,
+  "mechanism": "valve",
+  "valves": [
+    {
+      "id": 1,
+      "semitones": -2
+    },
+    {
+      "id": 2,
+      "semitones": -1
+    },
+    {
+      "id": 3,
+      "semitones": -3
+    }
+  ],
+  "tubes": [
+    {
+      "id": "main",
+      "basePitch": 39,
+      "triggerPressed": false
+    }
+  ],
+  "fingeringOverrides": [],
+  "verification": "theoretical_model_only"
+}
