@@ -36,6 +36,8 @@ xcodebuild -project BrassSimulator.xcodeproj -scheme BrassSimulator \
 ## 設計・データ
 
 - [基本設計 0.3](docs/BrassSimulator_BasicDesign.md)（要件、Epic、データ、フロー、テスト計画、今回の実装との差分）
+- [デモモード詳細設計](docs/Demo_LogicDesign.md)（日本語の処理定義、実装・テストとの対応）
+- [デモモードのシーケンス図](docs/Demo_SequenceDiagrams.md)（演奏準備、再生と同期、一時停止・再開・停止）
 - [実装状況と検証](docs/ImplementationStatus.md)
 - [楽曲JSON Schema](docs/schemas/score.schema.json)
 - [楽器JSON Schema](docs/schemas/instrument.schema.json)

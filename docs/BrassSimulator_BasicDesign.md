@@ -513,6 +513,8 @@ Assemblerは生成・依存注入に限る。実行時にService LocatorやGloba
 
 ## 5. 基本設計 — 代表フロー
 
+この節は設計時点の案。F01〜F03のWorking Skeletonにおける結線、処理順序、状態・例外の扱いは [デモモード詳細設計](Demo_LogicDesign.md) と [シーケンス図](Demo_SequenceDiagrams.md) を参照。
+
 ### F01 演奏準備（R01/R02/R07/R08）
 
 ```mermaid
