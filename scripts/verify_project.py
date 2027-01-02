@@ -56,8 +56,11 @@ refs=set(re.findall(r'"([A-F0-9]{24})"',pbx))
 assert refs <= ids
 xml=ElementTree.parse(scheme)
 assert {x.attrib['BlueprintIdentifier'] for x in xml.iter('BuildableReference')} <= ids
-for f in (root/'App').rglob('*.swift'):
-    assert f'path = "{f.name}";' in pbx
+ui_test_reference = xml.find('./TestAction/Testables/TestableReference/BuildableReference')
+assert ui_test_reference is not None and ui_test_reference.get('BlueprintName') == 'BrassSimulatorUITests'
+for directory in ['App', 'UITests']:
+    for f in (root/directory).rglob('*.swift'):
+        assert f'path = "{f.name}";' in pbx
 assert 'relativePath = "Core";' in pbx and 'productName = "BrassCore";' in pbx
 for name in ['Instruments','Scores','Localizable.xcstrings']:
     assert f'path = "{name}";' in pbx

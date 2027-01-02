@@ -178,6 +178,30 @@
 			path = "App";
 			sourceTree = "<group>";
 		};
+		7B25F37377B6BFF6044A3621 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "DemoPlaybackTests.swift";
+			sourceTree = "<group>";
+		};
+		4A3295E4DF55A4E173CA5AD5 = {
+			isa = "PBXBuildFile";
+			fileRef = "7B25F37377B6BFF6044A3621";
+		};
+		404E45194B106D65E89AAE0D = {
+			isa = "PBXGroup";
+			children = (
+				"7B25F37377B6BFF6044A3621",
+			);
+			path = "UITests";
+			sourceTree = "<group>";
+		};
+		AD81B1C6E1187A3F4B6846A9 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xcconfig";
+			path = "Signing.xcconfig";
+			sourceTree = "<group>";
+		};
 		12A6ACDE4805A2AD71E42E20 = {
 			isa = "PBXFileReference";
 			explicitFileType = "wrapper.application";
@@ -185,10 +209,18 @@
 			path = "BrassSimulator.app";
 			sourceTree = "BUILT_PRODUCTS_DIR";
 		};
+		16A37E6835398124848F4C24 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "BrassSimulatorUITests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
 		27376E0C7D98A85EF39644D5 = {
 			isa = "PBXGroup";
 			children = (
 				"12A6ACDE4805A2AD71E42E20",
+				"16A37E6835398124848F4C24",
 			);
 			name = "Products";
 			sourceTree = "<group>";
@@ -197,6 +229,8 @@
 			isa = "PBXGroup";
 			children = (
 				"0AC80366F051D3622055250B",
+				"404E45194B106D65E89AAE0D",
+				"AD81B1C6E1187A3F4B6846A9",
 				"27376E0C7D98A85EF39644D5",
 			);
 			sourceTree = "<group>";
@@ -260,6 +294,7 @@
 				ONLY_ACTIVE_ARCH = "YES";
 			};
 			name = "Debug";
+			baseConfigurationReference = "AD81B1C6E1187A3F4B6846A9";
 		};
 		AE24165D623E247655E452C0 = {
 			isa = "XCBuildConfiguration";
@@ -272,6 +307,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 			};
 			name = "Release";
+			baseConfigurationReference = "AD81B1C6E1187A3F4B6846A9";
 		};
 		1B9DAA1375A387B9D21031EF = {
 			isa = "XCConfigurationList";
@@ -372,6 +408,10 @@
 					404D73093D6C84F272BDBF47 = {
 						CreatedOnToolsVersion = "16.0";
 					};
+					405FCC4F591FA6B59E301088 = {
+						CreatedOnToolsVersion = "16.0";
+						TestTargetID = "404D73093D6C84F272BDBF47";
+					};
 				};
 			};
 			buildConfigurationList = "1B9DAA1375A387B9D21031EF";
@@ -392,7 +432,86 @@
 			projectRoot = "";
 			targets = (
 				"404D73093D6C84F272BDBF47",
+				"405FCC4F591FA6B59E301088",
 			);
+		};
+		44020A74399DD6608055DBA8 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.saclalis.BrassSimulatorUITests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_TARGET_NAME = "BrassSimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+			name = "Debug";
+		};
+		30F0983015D78AEFDF2BE1E8 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.saclalis.BrassSimulatorUITests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_TARGET_NAME = "BrassSimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		99C8D8CBCB3D9E84C3E3CD50 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"44020A74399DD6608055DBA8",
+				"30F0983015D78AEFDF2BE1E8",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		A7EFB0FA1DA52779CC12976B = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = "D126F759B199D41FFCF0AB76";
+			proxyType = 1;
+			remoteGlobalIDString = "404D73093D6C84F272BDBF47";
+			remoteInfo = "BrassSimulator";
+		};
+		60C126CC0619E5DF5CCE8775 = {
+			isa = "PBXTargetDependency";
+			target = "404D73093D6C84F272BDBF47";
+			targetProxy = "A7EFB0FA1DA52779CC12976B";
+		};
+		33B77852215F1EA74B99A42F = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"4A3295E4DF55A4E173CA5AD5",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		405FCC4F591FA6B59E301088 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "99C8D8CBCB3D9E84C3E3CD50";
+			buildPhases = (
+				"33B77852215F1EA74B99A42F",
+			);
+			buildRules = (
+			);
+			dependencies = (
+				"60C126CC0619E5DF5CCE8775",
+			);
+			name = "BrassSimulatorUITests";
+			productName = "BrassSimulatorUITests";
+			productReference = "16A37E6835398124848F4C24";
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 	};
 	rootObject = "D126F759B199D41FFCF0AB76";

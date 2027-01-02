@@ -22,6 +22,14 @@ xcodebuild -project BrassSimulator.xcodeproj -scheme BrassSimulator \
 
 プロジェクトファイルは同梱済み。通常は生成スクリプトを実行する必要はない。
 
+## XCUITestを実機で実行する
+
+1. iPhoneをMacに接続し、iPhoneのデベロッパモードを有効にする。
+2. プロジェクトルートの `Signing.local.xcconfig` に `DEVELOPMENT_TEAM = 自分のチームID` を設定する。アプリとテストランナーがこのローカル設定を使う。Xcodeの **Signing & Capabilities** で両ターゲットに同じTeamを選ぶ方法もある。設定したTeamで署名できない場合は、アプリとUIテストに利用可能なBundle Identifierを指定する。
+3. 共有スキーム **BrassSimulator** を選び、実行先を接続したiPhoneにする。**Product → Test（⌘U）** で `BrassSimulatorUITests` を実行する。
+
+`DemoPlaybackTests` は、内蔵楽曲で楽器切替、再生、一時停止中の位置保持、再開、停止、自然終了を確認する。結果とスクリーンショットはXcodeのReport Navigatorに残る。
+
 ## 今回動かすことを意図した範囲
 
 - 起動して内蔵楽曲を読み込み、16種類の楽器を選択。
@@ -69,6 +77,8 @@ BrassSimulator/
 │   │   ├── Instrument/
 │   │   └── Playback/
 │   └── Tests/                    # XCTest（8テスト）
+├── UITests/                      # XCUITest（デモ画面）
+├── Signing.xcconfig              # 開発署名のローカル設定を読み込む
 ├── docs/
 └── scripts/
 ```
@@ -78,7 +88,7 @@ AppはCoreへの依存をAssemblerで解決。
 
 ## 検証状況
 
-ビルド、CoreのXCTest、iPhoneシミュレータでの確認範囲は [実装・検証記録](docs/ImplementationStatus.md) を参照。
+ビルド、CoreのXCTest、シミュレータと実機での確認範囲は [実装・検証記録](docs/ImplementationStatus.md) を参照。
 
 本バージョンは公開用の完成品ではない。MIDI取込み、アプリ内の楽曲編集・保存、複数パート、自動音域判断、ゲーム、楽器固有音色、シーク・速度変更、実際の音声出力と表示の遅延測定は未実装。
 

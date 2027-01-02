@@ -1,0 +1,2 @@
+// Optional development signing for this checkout.
+#include? "Signing.local.xcconfig"
