@@ -30,6 +30,14 @@ xcodebuild -project BrassSimulator.xcodeproj -scheme BrassSimulator \
 
 `DemoPlaybackTests` は、内蔵楽曲で楽器切替、再生、一時停止中の位置保持、再開、停止、自然終了を確認する。結果とスクリーンショットはXcodeのReport Navigatorに残る。
 
+非対話の `xcodebuild test` では、テスト終了後の詳細診断が管理者認証を要求し、`CoreDeviceCLISupport.DiagnoseError error 0` が出ることがある。詳細診断が不要な実行では、Xcode 27.2で `-collect-test-diagnostics never` を指定できる。
+
+```sh
+xcodebuild -project BrassSimulator.xcodeproj -scheme BrassSimulator \
+  -destination 'platform=iOS,id=IPHONE_UDID' \
+  -collect-test-diagnostics never test
+```
+
 ## 今回動かすことを意図した範囲
 
 - 起動して内蔵楽曲を読み込み、16種類の楽器を選択。

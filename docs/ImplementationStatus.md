@@ -66,6 +66,13 @@ Coreの純粋計算・外部境界分離、標準SDK、Swift Concurrency（Async
 - [DemoPlaybackTests](../UITests/DemoPlaybackTests.swift) を、共有スキーム `BrassSimulator` のTestアクションに登録した。リポジトリのXcodeプロジェクトを使い、iPhone 12（iOS 26.6.1）で `xcodebuild test` を実行し、1件すべて成功した。開発TeamはGit管理外のローカル設定から読み込んだ。
 - 楽器切替、再生、一時停止中の進捗保持、再開、停止、自然終了を確認した。Xcodeのテスト終了後の診断収集は一部失敗した。テストの実行手順は [README](../README.md#xcuitestを実機で実行する) に記載した。
 
+### テスト終了後の詳細診断収集の調査（2027-01-02）
+
+- Xcode 27.2の実機テスト本体は成功していた。終了後に呼ばれた `devicectl diagnose` が認可エラーで終わり、詳細診断のZIPにはエラーログだけが残った。
+- テストと切り離した `devicectl` 実行でも、iPhoneとの接続とDeveloper Disk Imageサービスの準備後に同じエラーが出た。`CoreDeviceCLISupport.DiagnoseError` のコード0は `authorizationFailed`。同時刻のmacOSログに `sudo` の認証トークン取得失敗があり、非対話セッションでの `sudo -n -v` もパスワードを要求した。
+- 非対話で詳細診断が不要な場合は、[READMEの実行例](../README.md#xcuitestを実機で実行する) にあるXcodeのオプションを使える。共有スキームはXcode標準の診断設定を引き続き使う。
+- `-collect-test-diagnostics never` でiPhone 12とiPhone 16eシミュレータのXCUITestを再実行した。両方とも1件成功し、詳細診断の収集エラーは出なかった。各テスト結果にはスクリーンショット3枚が残った。
+
 ### 後続の検証課題
 
 - 静的JSON Schemaは項目の構造を検証する。時系列の衝突、拍子分母の2の累乗、運指整合性などはDomain側で検証。現状のBundleデコーダは未知の追加キーを許容するため、取込み機能では厳格なSchemaとの整合を詰める。
